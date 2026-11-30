@@ -18,5 +18,4 @@ A multi-page travel website presenting holiday destinations in **Italy, Spain an
 ## Running it
 Open `pagprincipala.html` through a local server, for example VS Code Live Server. The login uses `fetch()`, which doesn't work when the page is opened directly from disk (`file://`).
 
-## Note
 `users.json` contains demo accounts only. A real site would check credentials on a server.
