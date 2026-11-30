@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+}
+footer>h4::after{
+    content:"🏝️";
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: rgb(255, 238, 236);
+    color: rgb(34, 33, 33);
+}
+
+#top {
+    background-color: rgb(255, 199, 214);
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 0px;
+    border-bottom: 1px solid rgb(34, 33, 33);
+}
+#top a{
+    display: block;
+    text-align: left;
+    color: rgb(118, 8, 8);
+    margin-left: 10px;
+}
+#top a:hover {
+    color: rgb(255, 0, 195);
+    margin-left: 10px;
+    font-size: 1.1em;
+}
+#top>h1 {
+    margin-bottom: 20px;
+}
+
+section > h2{
+    margin-bottom: 8px;
+    font-family:"Playfair Display", serif;
+    text-align: left;
+}
+section:nth-of-type(2) > h2 {
+    text-align: center;
+}
+#info-contact {
+    border-top: 1px rgb(0, 0, 0);
+    border-bottom: 1px rgb(0, 0, 0);
+}
+#info-contact ul {
+    list-style: none;
+    padding: 3px;
+}
+#info-contact ul li {
+    margin-bottom: 8px;
+}
+#info-contact a{
+    color: rgb(179, 0, 94);
+    text-decoration: none;
+    font-weight: bold;
+}
+#info-contact a:hover {
+    text-decoration: underline;
+}
+
+#adauga {
+    border-top: 1px rgb(0, 0, 0);
+    display: flex;
+    background-image: url('damask2.jpg');
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-size: cover;
+    flex-direction: column;
+    align-items: center; 
+    gap: 3px;   
+}
+form {
+    max-width: 450px;
+    background-color: rgb(250, 182, 203);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+input, textarea {
+    width: 100%;
+    padding: 22px;
+    border-radius: 6px;
+    border: 1px solid rgb(170, 170, 170);
+    font-size: 14px;
+}
+button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 92%;
+    background-color: rgb(255, 138, 175);
+    color: white;
+    border: 1px solid rgb(170, 170, 170);
+    border-radius: 6px;
+    font-size: 1em;
+}
+button:hover {
+    background-color: rgb(224, 105, 142);
+}
+form::after {
+    content:"✔️";
+    font-size: 1.3em;
+}
+
+footer {
+    border-top: 1px solid rgb(34, 33, 33);
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(249, 162, 194);
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+}
+footer h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+}
+footer a {
+    color: rgb(118, 8, 8);
+}
+footer a:hover {
+    color: rgb(255, 0, 195);
+}
+
+#recenzii {
+    border-top: 1px solid rgb(0, 0, 0);
+    padding: 20px;
+    background-color: rgb(255, 238, 236);
+}
+#container-recenzii {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.recenzie {
+    background-color: rgb(250, 182, 203);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid rgb(170, 170, 170);
+}
+
+.delete-btn {
+    width: 95%;
+    background-color: rgb(253, 136, 173);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 3px 6px;
+    cursor: pointer;
+    font-size: 0.7em;
+}
+.delete-btn:hover {
+    background-color: rgb(224, 105, 142);
+}
+
+.recenzie.selectata {
+  outline: 3px solid rgb(179, 0, 94);
+  background-color: rgb(255, 210, 225);
+}

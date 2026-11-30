@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Momo+Signature&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+footer>h4::after{
+    content:"🏝️";
+}
+#top>h1::after{
+    content:"🍋";
+}
+#top>h1::before{
+    content:"🏖️";
+}
+
+nav {
+    background-color: rgb(131, 190, 239);
+    padding: 20px;
+    top: 0;
+    z-index: 100;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    color: rgb(59, 21, 150);
+    font-weight: bold;
+    display: block;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 10px;
+    transition: background-color 1s, color 2s;
+}
+nav a:hover {
+    background-color: rgb(219, 226, 179);
+    color: rgb(80, 55, 222);
+    height:2em;
+}
+nav > ul.meniu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    height:2em;
+}
+nav > ul.meniu > li {
+    flex:1 1 150px;
+    height:3em;
+	line-height:1em;
+    background-color: rgb(240, 240, 128);
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+}
+
+footer {
+    border-top: 1px solid rgb(34, 33, 33);
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(131, 190, 239);
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+}
+footer h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+}
+footer a {
+    color: rgb(118, 8, 8);
+}
+footer a:hover {
+    color: rgb(255, 0, 195);
+}
+
+table {
+    width: 100%;
+    margin-top:10px;
+    border-collapse: collapse;
+    background-color: rgb(131, 190, 239);
+}
+table td, th {
+    border: 1.2px solid rgb(7, 11, 93);
+    padding:8px;
+    text-align: center;
+    font-size: 16px;
+}
+table tr:nth-child(1) {
+    background-color: rgb(20, 30, 122);
+    color:white;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: rgb(236, 236, 216);
+    color: rgb(34, 33, 33);
+    animation: color 7s 4 forwards;
+}
+#top {
+    text-align: center;
+    background-image: url('it2.jpg');
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-size: cover;
+    color:rgb(4, 255, 255);
+    padding: 20px;
+    font-family: "Momo Signature", serif;
+}
+section {
+    padding: 20px;
+    text-align: center;
+    margin: 20px auto;
+    width: 90%;
+    border-radius: 7px;
+    background-color: rgb(253, 253, 143);
+    transition: transform 0.4s;
+    font-family: 'Times New Roman', serif;
+}
+section:hover {
+    transform: translateY(-5px);
+}
+section p,ul,li {
+    font-size: 16px;
+}
+section ul {
+    list-style: none;
+}
+section a {
+    color:blue;
+}
+section a:hover {
+    color:rgb(107, 150, 224);
+}
+section ul {
+    padding-left: 25px;
+}
+section li {
+    margin-bottom: 8px;
+}
+main h2,h3 {
+    font-family: "Times New Roman", serif;
+    text-align: center;
+    color: rgb(27, 7, 74);
+    margin-bottom: 15px;
+}
+
+main > section:nth-child(4) {
+    border-left: 6px solid rgb(131, 190, 239);
+}
+main > section:nth-child(2) {
+    border-left: 6px solid rgb(131, 190, 239);
+}
+main > section:nth-child(6) {
+    border-left: 6px solid rgb(131, 190, 239);
+}
+main > section:nth-child(3) {
+    border-right: 6px solid rgb(57, 155, 235);
+}
+main > section:nth-child(5) {
+    border-right: 6px solid rgb(57, 155, 235);
+}
+main > section:nth-child(7) {
+    border-right: 6px solid rgb(57, 155, 235);
+    border-left: 6px solid rgb(131, 190, 239);
+}
+
+figcaption {
+    text-align: center;
+    padding-top: 5px;
+    font-style: italic;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 5px;
+    padding: 20px;
+}
+.container img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.6s, filter 1s;
+}
+.container img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.12); 
+}
+.container .clip {
+    width: 160%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.6s, filter 1s;
+}
+.container .clip:hover {
+    transform: scale(1.1);
+    filter: brightness(1.12);
+}
+
+@keyframes color {
+ 0% {
+   background-color: rgb(248, 246, 204); 
+ }
+ 50% {
+   background-color: rgb(248, 211, 189);
+ }
+ 100% {
+   background-color: #C7E8FF; 
+ }
+}
+
+.icon, #check {
+  display: none;
+}
+
+@media screen and (max-width:600px){
+    body{
+        font-size: 14px;
+        padding: 0;
+    }
+    #top{
+        font-size: 22px;
+    }
+
+    nav > ul.meniu {
+        flex-direction: column;
+        align-items:flex-start;
+        gap: 5px;
+        height: 15em;
+        line-height: 3.5em;
+    }
+    nav > ul.meniu > li {
+        width: 100%;
+        height: auto;
+    }
+    nav > ul.meniu > li{
+        background-color: rgb(241, 199, 59);
+    }
+    iframe{
+        width:100%;
+    }
+    .icon{
+        display:block;
+        position:fixed;
+        top:20px;
+        font-size: 2em;
+        color: darkred;
+    }
+    nav > ul.meniu {
+        display:none ;
+    }
+    #check:checked + ul.meniu {
+        display: flex ;
+    }
+    .container .clip {
+    width: 80%;
+    height: auto;
+}
+}
